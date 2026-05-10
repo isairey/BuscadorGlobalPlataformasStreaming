@@ -51,15 +51,6 @@ El proyecto fue desarrollado para practicar:
 - Full Stack Development
 - Web Applications
 
----
-
-# 📸 Preview
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Colaski/global-streaming-search/master/demo/demo.png" width="900"/>
-
-</div>
 
 ---
 
@@ -172,7 +163,7 @@ La aplicación utiliza una API **NO oficial** de JustWatch.
 # 📂 Estructura del Proyecto
 
 ```bash
-global-streaming-search/
+BuscadorGlobalPlataformasStreaming/
 │
 ├── src/                     # Código fuente
 ├── public/                  # Archivos públicos
@@ -190,7 +181,7 @@ global-streaming-search/
 ## 1️⃣ Clonar repositorio
 
 ```bash
-git clone https://github.com/Colaski/global-streaming-search.git
+git clone https://github.com/isairey/BuscadorGlobalPlataformasStreaming.git
 ```
 
 ---
@@ -198,7 +189,7 @@ git clone https://github.com/Colaski/global-streaming-search.git
 ## 2️⃣ Entrar al proyecto
 
 ```bash
-cd global-streaming-search
+cd BuscadorGlobalPlataformasStreaming
 ```
 
 ---
@@ -240,7 +231,7 @@ http://localhost:8000
 ## 🚀 Docker Hub
 
 ```bash
-docker run -p 8000:8000 colaski/global-streaming-search
+docker run -p 8000:8000 colaski/BuscadorGlobalPlataformasStreaming
 ```
 
 ---
@@ -250,7 +241,7 @@ docker run -p 8000:8000 colaski/global-streaming-search
 Disponible en Docker Hub:
 
 ```bash
-colaski/global-streaming-search
+colaski/BuscadorGlobalPlataformasStreaming
 ```
 
 ---
@@ -374,7 +365,7 @@ git push origin feature/nueva-funcion
 
 <div align="center">
 
-## Colaski
+## Isai Reyes
 
 Desarrollador enfocado en aplicaciones web, APIs multimedia y plataformas streaming modernas.
 
